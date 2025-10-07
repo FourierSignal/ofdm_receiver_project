@@ -1,0 +1,9 @@
+# TODO: Add configuration parameters
+fft_size: 1024
+cp_length: 72
+sample_rate: 15.36e6
+fpga_acceleration: true
+#input_source: pluto
+#pluto_uri: 192.168.1.1
+input_source: file
+file_path : '/home/linux1/Downloads/few_packets_of_96BytesData.bin'

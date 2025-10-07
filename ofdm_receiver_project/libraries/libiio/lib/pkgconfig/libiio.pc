@@ -1,0 +1,12 @@
+prefix=/media/linux1/600GB_EXT4/1_ZYNQ_IMPLEMENTATION_OFDM_Reciever/1_port_from_gnuRadio/ofdm_reciever_project/libraries/libiio
+exec_prefix=${prefix}
+libdir=/media/linux1/600GB_EXT4/1_ZYNQ_IMPLEMENTATION_OFDM_Reciever/1_port_from_gnuRadio/ofdm_reciever_project/libraries/libiio/lib
+includedir=/media/linux1/600GB_EXT4/1_ZYNQ_IMPLEMENTATION_OFDM_Reciever/1_port_from_gnuRadio/ofdm_reciever_project/libraries/libiio/include
+
+Name: libiio
+Description: Library for interfacing IIO devices
+Version: 1.0
+
+Requires:
+Libs: -L${libdir} -liio
+Cflags: -I${includedir}

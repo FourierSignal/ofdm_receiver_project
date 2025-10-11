@@ -1,8 +1,9 @@
 // TODO: Declare PlutoSource class
 #pragma once
 
-#include "InputSourceFactory.hpp"
-#include "IIOWrapper.hpp"
+#include "input_source_factory.hpp"
+#include "iio_wrapper.hpp"
+
 #include <memory>
 
 

@@ -2,7 +2,7 @@
 #pragma once
 
 
-#include "InputSourceFactory.hpp"
+#include "input_source_factory.hpp"
 #include <fstream>
 #include <complex>
 #include <vector>

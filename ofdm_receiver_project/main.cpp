@@ -1,15 +1,15 @@
 #include <iostream>
 #include <thread>
 #include <memory>
-
-#include "InputSourceFactory.hpp"
-#include "PlutoSource.hpp"
-#include "FileSource.hpp"
-#include "OFDMReceiver.hpp"
-#include "ConfigManager.hpp"
-
+#include "input_source_factory.hpp"
+#include "pluto_source.hpp"
+#include "file_source.hpp"
+#include "ofdm_receiver.hpp"
+#include "config_manager.hpp"
 
 
+
+//using namespace std;
 
 int main(int argc, char* argv[]) {
 
@@ -38,7 +38,12 @@ int main(int argc, char* argv[]) {
 
 
     std::thread rx_thread([&]() {
-        std::vector<std::complex<float>> rx_block(config.getFFTSize() + config.getCPLength());
+
+        std::cout << "Thread spawned\n";
+        
+        //vector of complex floats to hold block of rx samples
+        std::vector<std::complex<float>> rx_block(config.getFFTSize() + config.getCPLength()); 
+        
         while (source->stream_rx(rx_block)) {
             receiver.process_block(rx_block);
         }
@@ -47,4 +52,9 @@ int main(int argc, char* argv[]) {
     rx_thread.join();
     return 0;
 }
+
+
+
+
+
 

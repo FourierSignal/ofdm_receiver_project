@@ -1,2 +1,2 @@
 // TODO: Implement FPGAAccel.cpp
-#include "FPGAAccel.hpp"
+#include "fpga_accel.hpp"

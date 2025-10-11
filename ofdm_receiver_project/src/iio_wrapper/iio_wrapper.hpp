@@ -1,5 +1,4 @@
-#ifndef IIO_WRAPPER_H
-#define IIO_WRAPPER_H 
+#pragma once
 
 #include <vector>
 #include <complex>
@@ -22,4 +21,3 @@ private:
 };
 
 
-#endif

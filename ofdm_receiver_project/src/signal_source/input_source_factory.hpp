@@ -5,7 +5,7 @@
 #include <complex>
 #include <memory> 
 
-#include "ConfigManager.hpp"
+#include "config_manager.hpp"
 
 class InputSource {
 public:

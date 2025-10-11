@@ -1,9 +1,10 @@
 // TODO: Implement factory for creating InputSource instances
 
-#include "InputSourceFactory.hpp"
-#include "FileSource.hpp"
-#include "PlutoSource.hpp"
-#include "ConfigManager.hpp"
+#include "input_source_factory.hpp"
+#include "file_source.hpp"
+#include "pluto_source.hpp"
+#include "config_manager.hpp"
+
 
 // #include "FPGAInputSource.hpp" // future expansion
 #include <memory> 

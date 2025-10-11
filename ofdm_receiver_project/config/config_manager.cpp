@@ -1,5 +1,5 @@
 
-#include "ConfigManager.hpp"
+#include "config_manager.hpp"
 #include <iostream>
 
 ConfigManager::ConfigManager(const std::string& filename) {
@@ -41,4 +41,12 @@ std::string ConfigManager::getFilePath() const {
         return "";
     }
     return config["file_path"].as<std::string>();
+}
+
+bool ConfigManager::isHardwareBackend(const std::string& module) const {
+    return config[module]["backend"].as<std::string>() == "hardware";
+}
+
+bool ConfigManager::isCppModule(const std::string& module) const {
+    return config[module]["module"].as<std::string>() == "cpp";
 }

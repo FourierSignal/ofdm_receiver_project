@@ -1,4 +1,4 @@
-#include "IIOWrapper.hpp"
+#include "iio_wrapper.hpp"
 #include <iio.h>
 #include <iostream>
 
